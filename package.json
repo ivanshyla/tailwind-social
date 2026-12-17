@@ -1,0 +1,29 @@
+{
+  "name": "tailwind-social",
+  "version": "1.0.0",
+  "description": "Prepare social posts with AI agents, inspect connected channels and review drafts before publishing.",
+  "homepage": "https://social.tailwind.reviews/docs/sdk/node",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivanshyla/tailwind-social.git"
+  },
+  "type": "module",
+  "exports": "./tailwind_social.mjs",
+  "main": "./tailwind_social.mjs",
+  "files": [
+    "tailwind_social.mjs",
+    "example.mjs",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "social-media",
+    "mcp",
+    "marketing",
+    "sdk",
+    "content-creation"
+  ],
+  "license": "UNLICENSED"
+}

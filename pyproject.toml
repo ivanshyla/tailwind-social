@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tailwind-social"
+version = "1.0.0"
+description = "Prepare social posts with AI agents, inspect connected channels and review drafts before publishing."
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["social-media", "mcp", "marketing", "sdk"]
+
+[project.urls]
+Documentation = "https://social.tailwind.reviews/docs/sdk/python"
+Repository = "https://github.com/ivanshyla/tailwind-social"
+
+[tool.setuptools]
+py-modules = ["tailwind_social"]
