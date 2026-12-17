@@ -1,0 +1,27 @@
+{
+  "name": "n8n-nodes-tailwind-social",
+  "version": "1.0.0",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "license": "UNLICENSED",
+  "description": "Tailwind Social publishing and workspace nodes",
+  "homepage": "https://social.tailwind.reviews/integrations/n8n",
+  "repository": "https://github.com/ivanshyla/tailwind-social",
+  "files": [
+    "nodes",
+    "credentials"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "nodes/TailwindSocial.node.js"
+    ],
+    "credentials": [
+      "credentials/TailwindSocialApi.credentials.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.82.0"
+  }
+}

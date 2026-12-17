@@ -4,6 +4,10 @@ Prepare social posts with AI agents, inspect connected channels and review draft
 
 [Workspace](https://social.tailwind.reviews) · [API reference](https://social.tailwind.reviews/api) · [MCP guide](https://social.tailwind.reviews/docs/mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/reviews.tailwind.social%2Fpublisher/versions/latest)
 
+## Automation integrations
+
+[Install the n8n node](automation/n8n/) · [Make app and blueprints](automation/make/) · [Cloud workflows](automation/)
+
 ## First private draft
 
 Download the [latest release](https://github.com/ivanshyla/tailwind-social/releases/latest) or clone this repository. Use Node.js 20+ or Python 3.9+. Both clients use the standard library only.
